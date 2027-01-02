@@ -1,0 +1,196 @@
+{
+  "status": "online",
+  "label": "Online",
+  "summary": "Il sito del Corso di Laurea DIETI e la pagina del Calendario Esami sono raggiungibili.",
+  "checkedAt": "2027-01-02T17:24:03Z",
+  "url": "https://informatica.dieti.unina.it/index.php/it/",
+  "httpStatus": 200,
+  "latencyMs": 1715,
+  "uptimePct": 100,
+  "services": [
+    {
+      "id": "portal",
+      "name": "Sito CdL Informatica DIETI",
+      "url": "https://informatica.dieti.unina.it/index.php/it/",
+      "status": "online",
+      "httpStatus": 200,
+      "latencyMs": 1715,
+      "detail": "HTTP 200 • 1715 ms"
+    },
+    {
+      "id": "calendar",
+      "name": "Pagina Calendario Esami",
+      "url": "https://informatica.dieti.unina.it/index.php/it/servizi-per-gli-studenti/calendario-esami/calendario-esami-laurea-triennale",
+      "status": "online",
+      "httpStatus": 200,
+      "latencyMs": 1296,
+      "detail": "HTTP 200 • 1296 ms"
+    }
+  ],
+  "extraServices": [
+    {
+      "id": "segrepass",
+      "name": "Segrepass UNINA",
+      "url": "https://www.segrepass.unina.it/",
+      "status": "down",
+      "httpStatus": 0,
+      "latencyMs": 674,
+      "detail": "Errore certificato SSL/TLS"
+    },
+    {
+      "id": "docenti",
+      "name": "Portale Docenti UNINA",
+      "url": "https://www.docenti.unina.it/",
+      "status": "online",
+      "httpStatus": 200,
+      "latencyMs": 687,
+      "detail": "HTTP 200 • 687 ms"
+    }
+  ],
+  "history": [
+    {
+      "t": "2026-12-27T09:26:45Z",
+      "s": "online",
+      "ms": 1722,
+      "c": 200
+    },
+    {
+      "t": "2026-12-27T16:38:05Z",
+      "s": "online",
+      "ms": 1730,
+      "c": 200
+    },
+    {
+      "t": "2026-12-27T21:00:30Z",
+      "s": "online",
+      "ms": 1451,
+      "c": 200
+    },
+    {
+      "t": "2026-12-28T01:02:03Z",
+      "s": "online",
+      "ms": 1571,
+      "c": 200
+    },
+    {
+      "t": "2026-12-28T08:03:41Z",
+      "s": "online",
+      "ms": 1659,
+      "c": 200
+    },
+    {
+      "t": "2026-12-28T18:58:30Z",
+      "s": "online",
+      "ms": 1777,
+      "c": 200
+    },
+    {
+      "t": "2026-12-29T02:23:30Z",
+      "s": "online",
+      "ms": 1559,
+      "c": 200
+    },
+    {
+      "t": "2026-12-29T10:00:24Z",
+      "s": "online",
+      "ms": 2024,
+      "c": 200
+    },
+    {
+      "t": "2026-12-29T17:57:00Z",
+      "s": "online",
+      "ms": 1752,
+      "c": 200
+    },
+    {
+      "t": "2026-12-29T23:32:00Z",
+      "s": "online",
+      "ms": 1608,
+      "c": 200
+    },
+    {
+      "t": "2026-12-30T03:44:03Z",
+      "s": "online",
+      "ms": 2263,
+      "c": 200
+    },
+    {
+      "t": "2026-12-30T11:17:07Z",
+      "s": "online",
+      "ms": 2012,
+      "c": 200
+    },
+    {
+      "t": "2026-12-30T18:29:50Z",
+      "s": "online",
+      "ms": 2099,
+      "c": 200
+    },
+    {
+      "t": "2026-12-31T00:02:05Z",
+      "s": "online",
+      "ms": 1603,
+      "c": 200
+    },
+    {
+      "t": "2026-12-31T06:12:20Z",
+      "s": "online",
+      "ms": 2041,
+      "c": 200
+    },
+    {
+      "t": "2026-12-31T14:27:04Z",
+      "s": "online",
+      "ms": 1850,
+      "c": 200
+    },
+    {
+      "t": "2026-12-31T21:03:19Z",
+      "s": "online",
+      "ms": 1571,
+      "c": 200
+    },
+    {
+      "t": "2027-01-01T01:54:10Z",
+      "s": "online",
+      "ms": 1782,
+      "c": 200
+    },
+    {
+      "t": "2027-01-01T09:43:05Z",
+      "s": "online",
+      "ms": 2169,
+      "c": 200
+    },
+    {
+      "t": "2027-01-01T17:44:19Z",
+      "s": "online",
+      "ms": 2554,
+      "c": 200
+    },
+    {
+      "t": "2027-01-01T22:54:05Z",
+      "s": "online",
+      "ms": 2340,
+      "c": 200
+    },
+    {
+      "t": "2027-01-02T03:26:28Z",
+      "s": "online",
+      "ms": 1877,
+      "c": 200
+    },
+    {
+      "t": "2027-01-02T10:49:56Z",
+      "s": "online",
+      "ms": 1794,
+      "c": 200
+    },
+    {
+      "t": "2027-01-02T17:24:03Z",
+      "s": "online",
+      "ms": 1715,
+      "c": 200
+    }
+  ]
+}
